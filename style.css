@@ -1,0 +1,226 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 15px;
+    background-color: #d6e5d2;
+}
+
+.naglowek {
+    position: sticky;
+    top: 0;
+    background-color: #789b70;
+    padding: 10px;
+    z-index: 10;
+}
+
+.logo {
+    text-align: center;
+    animation: logo 3s infinite;
+}
+
+@keyframes logo {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.menu {
+    text-align: center;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 10px;
+    color: black;
+}
+
+.menu-tablet,
+.menu-telefon {
+    display: none;
+}
+
+.start {
+    margin: 25px 0;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #b7cdb0;
+    padding: 15px;
+}
+
+.element {
+    width: 32%;
+    padding: 5px;
+}
+
+.element img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+form {
+    background-color: #b7cdb0;
+    padding: 15px;
+}
+
+textarea {
+    width: 250px;
+    height: 80px;
+}
+
+iframe {
+    width: 80%;
+    height: 350px;
+}
+
+.stopka {
+    background-color: #789b70;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 599px) {
+    body {
+        background-color: #c9e2f2;
+    }
+
+    .naglowek {
+        background-color: #80b5d8;
+    }
+
+    .menu-komputer,
+    .menu-tablet {
+        display: none;
+    }
+
+    .menu-telefon {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu-telefon a {
+        display: block;
+        border-bottom: 1px solid black;
+        text-decoration: none;
+    }
+
+    .element {
+        width: 100%;
+    }
+
+    .element img {
+        height: 220px;
+    }
+
+    .start {
+        display: none;
+    }
+
+    iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    .stopka {
+        background-color: #80b5d8;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 1199px) {
+    body {
+        background-color: #f0e2b6;
+    }
+
+    .naglowek {
+        background-color: #d9c47e;
+    }
+
+    .menu-komputer,
+    .menu-telefon {
+        display: none;
+    }
+
+    .menu-tablet {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu-tablet a {
+        border: 1px solid black;
+        margin: 3px;
+        text-decoration: none;
+    }
+
+    .element {
+        width: 48%;
+    }
+
+    .element img {
+        height: 220px;
+    }
+
+    .element:last-child {
+        display: none;
+    }
+
+    iframe {
+        width: 90%;
+    }
+
+    .stopka {
+        background-color: #d9c47e;
+    }
+}
+
+@media (min-width: 1200px) {
+    body {
+        background-color: #d6e5d2;
+    }
+
+    .naglowek {
+        background-color: #789b70;
+    }
+
+    .menu-komputer {
+        display: block;
+    }
+
+    .menu-komputer a {
+        text-decoration: none;
+        border-bottom: 2px solid black;
+        margin: 0 10px;
+    }
+
+    .menu-tablet,
+    .menu-telefon {
+        display: none;
+    }
+
+    .stopka {
+        background-color: #789b70;
+    }
+}
